@@ -1,2 +1,4 @@
-Day_14
 *.dSYM/
+Day_*
+!Day_*.c
+first.js
